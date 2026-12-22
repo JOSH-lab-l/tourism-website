@@ -1,0 +1,5 @@
+# Update the Sitemap URL below to the official KTH Tours domain upon deployment.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.kthtours-example.com/sitemap.xml

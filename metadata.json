@@ -1,0 +1,6 @@
+{
+  "name": "KTH Tours",
+  "description": "Discover Africa with KTH Tours — premium safari itineraries, gorilla trekking, wildlife encounters, cultural experiences, and scenic getaways across East Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
